@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blipwave — Make chiptune music that sounds composed</title>
+  <meta name="description" content="Blipwave is a chiptune-style music maker for Mac. It plays like a small hardware synth, grows into a full studio, and writes a musical bridge between every section with Smart Transitions. Exports seamless loops, stems and transition clips for games and videos.">
+  <link rel="canonical" href="https://factoriato.github.io/blipwave-site/">
+
+  <meta name="theme-color" content="#f6f4f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131417" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blipwave">
+  <meta property="og:title" content="Blipwave — Make chiptune music that sounds composed">
+  <meta property="og:description" content="A retro music maker for Mac that plays like a little hardware synth and grows into a full studio. Smart Transitions write the bridge between every section.">
+  <meta property="og:url" content="https://factoriato.github.io/blipwave-site/">
+  <meta property="og:image" content="https://factoriato.github.io/blipwave-site/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blipwave app icon, a dot-matrix square wave, next to the device view with its retro screen, six knobs and 16 lit steps">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blipwave — Make chiptune music that sounds composed">
+  <meta name="twitter:description" content="A chiptune-style music maker for Mac, with Smart Transitions between every section.">
+  <meta name="twitter:image" content="https://factoriato.github.io/blipwave-site/assets/og-image.png">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/screens/basic.webp" type="image/webp" media="(prefers-color-scheme: light)">
+  <link rel="preload" as="image" href="assets/screens/basic-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Blipwave home">
+        <img src="assets/icons/favicon-64.png" alt="" width="28" height="28">
+        <span>Blipwave</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary">
+        <ul>
+          <li><a href="#modes">Two modes</a></li>
+          <li><a href="#transitions">Smart Transitions</a></li>
+          <li><a href="#exports">Exports</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="matrix" aria-hidden="true" focusable="false"><use href="#matrix-wave"/></svg>
+      <div class="container hero-copy">
+        <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Chiptune-style music maker<span class="hide-sm"> · macOS</span></p>
+        <h1 class="reveal" id="hero-title">Make chiptune music that sounds&nbsp;composed.</h1>
+        <p class="lede reveal">Blipwave plays like a little hardware synth and grows into a full studio. Turn knobs, tap steps, and let Smart Transitions write the bridge between every section of your song.</p>
+        <div class="cta-row reveal">
+          <p class="status">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52ZM14.2 6.13c.6-.74 1.01-1.75.9-2.77-.87.04-1.93.58-2.55 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.57-1.22Z" fill="currentColor"/></svg>
+            Coming soon to the Mac App Store
+          </p>
+          <a class="btn btn-ghost btn-lg" href="#modes">See how it works
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <p class="fineprint reveal">In development · Free to start · Pro $9.99 one-time · <span class="muted">Windows later</span></p>
+      </div>
+
+      <div class="container hero-shot reveal">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <figure class="window">
+          <picture>
+            <source srcset="assets/screens/basic-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+            <source srcset="assets/screens/basic.webp" type="image/webp">
+            <img src="assets/screens/basic.png" width="1600" height="1000" fetchpriority="high"
+                 alt="Blipwave in Basic mode, the device: an amber retro screen showing a 25% pulse wave, six big knobs named Tone, Punch, Wobble, Glide, Echo and Crunch, track buttons for Lead, Harmony, Bass and Drums, the scenes Intro, A Theme, B Bridge and Ending with a Build-up Smart Transition queued, 16 lit step pads and a piano keyboard.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Two modes -->
+    <section class="section section-tint" id="modes" aria-labelledby="modes-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">One song, two modes</p>
+          <h2 id="modes-title">Start on the device. Finish in the studio.</h2>
+          <p>Both modes edit the same song. Sketch a loop in minutes on the device, then switch with <kbd>⌘2</kbd> and shape every note in the studio. Nothing to export, nothing to start over.</p>
+        </header>
+
+        <article class="feature">
+          <div class="feature-copy reveal">
+            <span class="feature-icon fi-coral" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12 8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Basic mode: the device</h3>
+            <p>A compact panel that looks and feels like a small hardware synth. Pick a track, turn a knob, tap the steps and hear it change on the next beat. No music theory needed to get something that sounds good.</p>
+            <ul class="checks">
+              <li><strong>Six big knobs</strong> and a retro screen that shows the sound and its wave.</li>
+              <li><strong>A 16-step sequencer</strong> per track and scene, 1 to 4 bars long.</li>
+              <li><strong>Scenes</strong> you queue while it plays, joined by a Smart Transition.</li>
+              <li><strong>Style, tempo and tap tempo</strong>, plus Variation and Random for new ideas.</li>
+            </ul>
+          </div>
+          <figure class="window window-shot feature-media reveal">
+            <div class="window-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Basic · the device</span></div>
+            <picture>
+              <source srcset="assets/screens/device-crop-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+              <source srcset="assets/screens/device-crop.webp" type="image/webp">
+              <img src="assets/screens/device-crop.png" width="1400" height="662" loading="lazy"
+                   alt="The device's top half: the retro screen reading Lead, pulse, SQ 25% in key C minor, the six knobs with their values, track buttons, Chord set to a C minor triad, Arp going up in sixteenths, Motion, and the scenes row with A Theme playing and B Bridge queued after a 2-bar Build-up transition.">
+            </picture>
+          </figure>
+        </article>
+
+        <article class="feature is-flipped">
+          <div class="feature-copy reveal">
+            <span class="feature-icon fi-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 9h4M9 13h6M13 17h4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Advanced mode: the studio</h3>
+            <p>The same song in full detail, laid out like a modern music app: tracks on the left, the arrangement and editors in the middle, an inspector on the right. Calm, precise and quick from the keyboard.</p>
+            <ul class="checks">
+              <li><strong>Arrangement timeline:</strong> reorder, resize, repeat and set the loop point.</li>
+              <li><strong>Piano roll</strong> with snap, scale rows, accents and ghost notes from other tracks.</li>
+              <li><strong>Chord row</strong> with suggestions that fit the key <span class="tag tag-pro">Pro</span></li>
+              <li><strong>Tracker, sound editor and automation lanes</strong> <span class="tag tag-pro">Pro</span></li>
+              <li>A mixer with volume, pan, mute and solo, and unlimited undo across both modes.</li>
+            </ul>
+          </div>
+          <figure class="window feature-media reveal">
+            <picture>
+              <source srcset="assets/screens/advanced-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+              <source srcset="assets/screens/advanced.webp" type="image/webp">
+              <img src="assets/screens/advanced.png" width="1600" height="1000" loading="lazy"
+                   alt="Blipwave in Advanced mode, the studio: tracks on the left, an arrangement of Intro, A Theme, B Bridge, A Theme and Ending with transition blocks between them, a piano roll showing the selected Build-up transition as dashed green generated notes, and an inspector with the transition's settings, the six knobs and the sound editor.">
+            </picture>
+          </figure>
+        </article>
+
+        <div class="work-grid work-grid-2">
+          <figure class="shot-card reveal">
+            <div class="window">
+              <picture>
+                <source srcset="assets/screens/tracker-crop-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+                <source srcset="assets/screens/tracker-crop.webp" type="image/webp">
+                <img src="assets/screens/tracker-crop.png" width="1400" height="1341" loading="lazy"
+                     alt="The tracker view of the A to B transition: numbered rows in hexadecimal with columns for Lead, Harmony, Bass and Drums, each with note, instrument and volume, and drum hits named KICK and SNR.">
+              </picture>
+            </div>
+            <figcaption>
+              <h3>A tracker, for the purists <span class="tag tag-pro">Pro</span></h3>
+              <p>Edit the same notes row by row with note, instrument, volume and effect columns, entirely from the keyboard.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot-card reveal">
+            <div class="window">
+              <picture>
+                <source srcset="assets/screens/mixer-crop-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+                <source srcset="assets/screens/mixer-crop.webp" type="image/webp">
+                <img src="assets/screens/mixer-crop.png" width="1400" height="1341" loading="lazy"
+                     alt="The mixer: a strip for each of Lead, Harmony, Bass and Drums with pan, a volume fader at 80%, a level meter and mute and solo, and a Master strip with volume, echo, crunch and tone.">
+              </picture>
+            </div>
+            <figcaption>
+              <h3>A mixer that stays simple</h3>
+              <p>Volume, pan, mute and solo per track, and master echo, crunch and tone with a limiter on the output.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart Transitions -->
+    <section class="section" id="transitions" aria-labelledby="transitions-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker kicker-go">Smart Transitions</p>
+          <h2 id="transitions-title">The hard part, written for you.</h2>
+          <p>Going from the overworld theme to the battle, or from verse to chorus, is one of the hardest things in music. When one scene changes into another, Blipwave writes a short musical bridge so the change sounds composed, not cut.</p>
+        </header>
+
+        <ol class="styles" aria-label="The five transition styles">
+          <li class="style-card reveal" style="--c: var(--c-teal)">
+            <span class="style-wave" aria-hidden="true"><svg viewBox="0 0 64 24"><path d="M2 20c10 0 12-16 30-16s20 16 30 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+            <h3>Smooth <span class="tag tag-free">Free</span></h3>
+            <p>Lead-in notes that walk toward the first note of the next melody.</p>
+          </li>
+          <li class="style-card reveal" style="--c: var(--c-amber)">
+            <span class="style-wave" aria-hidden="true"><svg viewBox="0 0 64 24"><path d="M2 21h8v-3h8v-4h8v-4h8V6h8V3h8m0 0h12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Build-up <span class="tag tag-pro">Pro</span></h3>
+            <p>A rising arpeggio, an opening tone and a drum roll into the next section.</p>
+          </li>
+          <li class="style-card reveal" style="--c: var(--c-coral)">
+            <span class="style-wave" aria-hidden="true"><svg viewBox="0 0 64 24"><path d="M2 6h24m12 0h0M44 21V3m0 9h18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Drop <span class="tag tag-pro">Pro</span></h3>
+            <p>A short silence or a hit, then the new section lands.</p>
+          </li>
+          <li class="style-card reveal" style="--c: var(--c-go)">
+            <span class="style-wave" aria-hidden="true"><svg viewBox="0 0 64 24"><path d="M2 18h28V6h32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Cut <span class="tag tag-free">Free</span></h3>
+            <p>A clean switch on the beat, with a stinger.</p>
+          </li>
+          <li class="style-card reveal" style="--c: var(--c-violet)">
+            <span class="style-wave" aria-hidden="true"><svg viewBox="0 0 64 24"><path d="M2 4h10v4h10v4h10M32 20h10v-4h10v-4h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Fade <span class="tag tag-pro">Pro</span></h3>
+            <p>Tracks leave and enter one at a time.</p>
+          </li>
+        </ol>
+
+        <article class="feature feature-wide">
+          <div class="feature-copy reveal">
+            <span class="feature-icon fi-go" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 17h5l3-10 3 10h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="m18 14 3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Musical, not just a crossfade</h3>
+            <p>Each bridge is built from music-theory rules and the style you choose. It switches on the next beat, bar or phrase, never in the middle of a note, and the tracks hand over one at a time.</p>
+            <ul class="checks checks-go">
+              <li><strong>Key changes:</strong> linking chords, like a pivot chord, so the new key sounds natural.</li>
+              <li><strong>Tempo changes:</strong> a gradual ramp across the bridge.</li>
+              <li><strong>Try another</strong> for a new take, <strong>Preview</strong> to hear the end of one scene, the bridge and the start of the next.</li>
+              <li>Generated notes are drawn dashed until you edit them. Edit one and the bridge is yours; Regenerate goes back.</li>
+              <li><strong>The full transition editor</strong> <span class="tag tag-pro">Pro</span>: length, switch point, key change, tempo ramp, keep drums playing and energy.</li>
+            </ul>
+          </div>
+          <figure class="window window-shot feature-media reveal">
+            <div class="window-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Advanced · Transition A → B</span></div>
+            <picture>
+              <source srcset="assets/screens/transition-crop-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+              <source srcset="assets/screens/transition-crop.webp" type="image/webp">
+              <img src="assets/screens/transition-crop.png" width="1400" height="670" loading="lazy"
+                   alt="A generated transition in the studio: the piano roll shows the bridge between A Theme and B Bridge as dashed green notes under the chords &ldquo;Cm auto&rdquo; and &ldquo;B&#9837;7 to E&#9837;&rdquo;. The inspector shows Transition A to B, generated, style Build-up, 2 bars, switch on next bar, key change auto pivot from C minor to E&#9837; major with pivot B&#9837;, tempo ramp and keep drums on, energy rising, and the buttons Try another and Preview.">
+            </picture>
+          </figure>
+        </article>
+        <p class="note reveal">Everything is generated on your Mac, with no network. The same song and seed always give the same bridge.</p>
+      </div>
+    </section>
+
+    <!-- Instrument feel -->
+    <section class="section section-tint facts-section" id="device" aria-labelledby="device-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Feels like an instrument</p>
+          <h2 id="device-title">Turn it, tap it, play it.</h2>
+          <p>Basic mode is built to be played, not filled in. Every change can be heard within a beat while the song runs.</p>
+        </header>
+        <ul class="facts">
+          <li class="fact reveal">
+            <span class="fact-icon fi-coral" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="17" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <p class="fact-big">Six big knobs</p>
+            <p>Tone, Punch, Wobble, Glide, Echo and Crunch. Each one moves several sound settings at once. Drag, scroll, or double-click to reset.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon fi-amber" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="4" height="10" rx="1.2" fill="currentColor"/><rect x="10" y="7" width="4" height="10" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="17" y="7" width="4" height="10" rx="1.2" fill="currentColor"/></svg></span>
+            <p class="fact-big">16 steps</p>
+            <p>Tap a step to turn it on; hold it to set pitch, length, accent and velocity. Patterns run 1 to 4 bars.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon fi-rec" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <p class="fact-big">Motion recording</p>
+            <p>Hold Record and turn a knob: the movement becomes part of the pattern, step by step. Clear it per knob.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon fi-teal" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 6v7m5-7v7m5-7v7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <p class="fact-big">Keyboard and MIDI</p>
+            <p>Play two octaves on the computer keyboard, or plug in a MIDI keyboard. Chord mode plays a chord in the song&rsquo;s key; Arp runs it for you.</p>
+          </li>
+        </ul>
+        <p class="note reveal">Five styles set the instruments, drum kit, effects and groove for the whole song: Pocket 8-bit and Arcade, plus Home console, 16-bit adventure and Lo-fi chip in Pro. The sounds are pulse waves at four widths, triangle, noise, a 32-step custom wave and a simple FM voice. It&rsquo;s a retro <em>style</em>, not an emulation of any console; an optional Retro limits switch warns when a song goes past classic limits.</p>
+      </div>
+    </section>
+
+    <!-- Exports -->
+    <section class="section" id="exports" aria-labelledby="exports-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Ready-to-use exports</p>
+          <h2 id="exports-title">Straight into your game or video.</h2>
+          <p>Export what a project actually needs: a loop that never clicks, a stem per track, or every scene and transition as its own clip. Rendering runs faster than real time, with progress and cancel.</p>
+        </header>
+
+        <article class="feature">
+          <div class="feature-copy reveal">
+            <span class="feature-icon fi-coral" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Five kinds of export</h3>
+            <ul class="checks">
+              <li><strong>Full mix</strong> to WAV (16 or 24-bit, 44.1 or 48 kHz) or MP3, and OGG in Pro.</li>
+              <li><strong>Seamless loop</strong> <span class="tag tag-pro">Pro</span>: effect tails wrap into the start, loop points are written into the WAV file and OGG tags, with a small JSON file.</li>
+              <li><strong>Stems</strong> <span class="tag tag-pro">Pro</span>: one file per track, all the same length, so they line up.</li>
+              <li><strong>Transition clips</strong> <span class="tag tag-pro">Pro</span>: every scene as a loop and every transition as its own clip, plus JSON describing when it&rsquo;s safe to switch. Works with any game engine.</li>
+              <li><strong>MIDI</strong> <span class="tag tag-pro">Pro</span>: a standard MIDI file, one channel per track.</li>
+            </ul>
+          </div>
+          <figure class="window window-shot feature-media reveal">
+            <div class="window-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Export</span></div>
+            <picture>
+              <source srcset="assets/screens/export-crop-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+              <source srcset="assets/screens/export-crop.webp" type="image/webp">
+              <img src="assets/screens/export-crop.png" width="1400" height="918" loading="lazy"
+                   alt="The Export dialog for Sky Castle Theme, 1:03 long: Full mix, Seamless loop with loop points in the file plus JSON, Stems with one file per track, Transition clips with scene loops, transition clips and JSON for game engines, and MIDI with one channel per track; with format WAV, MP3 or OGG, bit depth and sample rate.">
+            </picture>
+          </figure>
+        </article>
+
+        <article class="feature is-flipped">
+          <div class="feature-copy reveal">
+            <span class="feature-icon fi-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5v9M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>A sound effects generator, built in</h3>
+            <p>Coins, jumps, lasers and menu blips for the same game, in the same style. Every click on a preset makes a new take; keep the ones you like and export them together.</p>
+            <ul class="checks">
+              <li>Ten presets: coin, jump, hit, power-up, laser, explosion, menu select, menu back, error and 1-up. Five are free.</li>
+              <li>Randomize for a new take, Mutate for a close variation <span class="tag tag-pro">Pro</span></li>
+              <li>An editor for pitch sweep, duration, wave, noise and echo <span class="tag tag-pro">Pro</span></li>
+              <li>Export WAV files; OGG files and zip packs with a list of names <span class="tag tag-pro">Pro</span></li>
+            </ul>
+          </div>
+          <figure class="window window-shot feature-media reveal">
+            <div class="window-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Sound effects</span></div>
+            <picture>
+              <source srcset="assets/screens/sfx-crop-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+              <source srcset="assets/screens/sfx-crop.webp" type="image/webp">
+              <img src="assets/screens/sfx-crop.png" width="1400" height="763" loading="lazy"
+                   alt="The Sound effects window: ten presets from Coin to 1-up, a retro screen drawing a coin sound's square wave rising from 444 Hz to 1.5 kHz, Play, Randomize, Mutate and Keep buttons, an editor with sliders for pitch, duration, noise, attack and echo, and four kept sounds ready to export.">
+            </picture>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- Who it's for -->
+    <section class="section section-tint facts-section" id="who" aria-labelledby="who-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Who it&rsquo;s for</p>
+          <h2 id="who-title">Easy as a toy. Deep as a tracker.</h2>
+        </header>
+        <ul class="facts">
+          <li class="fact reveal">
+            <span class="fact-icon fi-coral" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 10.5v4M5.5 12.5h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="15.5" cy="11.5" r="1.2" fill="currentColor"/><circle cx="18" cy="13.8" r="1.2" fill="currentColor"/></svg></span>
+            <p class="fact-big">Game makers</p>
+            <p>Loops, jingles and sound effects in one place, with seamless loops and transition clips for moving between game states.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon fi-violet" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 10.5 6-3v9l-6-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <p class="fact-big">Video creators</p>
+            <p>Retro intros and background loops, with smooth changes between segments and a Video intro template to start from.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon fi-teal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="16" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <p class="fact-big">Curious musicians</p>
+            <p>The hands-on feel of a little synth: live playing, knob motion and MIDI input, without a manual.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon fi-amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h4M4 9.5h4M4 14h4M4 18.5h4M11 5h9M11 9.5h6M11 14h9M11 18.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <p class="fact-big">Chiptune fans</p>
+            <p>A tracker view, a sound editor with custom waves, and keyboard shortcuts for everything. No hand-holding.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Free and Pro</p>
+          <h2 id="pricing-title">Free to make music. One price for everything else.</h2>
+          <p>The free version is a complete instrument. Blipwave Pro is a single purchase: no subscription, no expiration, and future updates included.</p>
+        </header>
+
+        <div class="table-wrap reveal">
+          <table class="plans">
+            <caption>What each version includes</caption>
+            <thead>
+              <tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Basic mode: six knobs, 16 steps, Chord, Arp, Motion</th><td class="yes"><span class="sr-only">Included</span></td><td class="yes"><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Tracks and scenes per song</th><td>4 and 4</td><td>8 tracks, unlimited scenes</td></tr>
+              <tr><th scope="row">Smart Transitions</th><td>Smooth, Cut</td><td>All five + editor</td></tr>
+              <tr><th scope="row">Styles</th><td>Pocket 8-bit, Arcade</td><td>All five + custom waves</td></tr>
+              <tr><th scope="row">Advanced mode: piano roll and arrangement</th><td class="yes"><span class="sr-only">Included</span></td><td class="yes"><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Chord row</th><td>View only</td><td>Edit</td></tr>
+              <tr><th scope="row">Tracker, sound editor, automation lanes</th><td class="no">—<span class="sr-only">Not included</span></td><td class="yes"><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Full mix to WAV or MP3</th><td class="yes"><span class="sr-only">Included</span></td><td class="yes"><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Seamless loops, stems, transition clips, MIDI, OGG</th><td class="no">—<span class="sr-only">Not included</span></td><td class="yes"><span class="sr-only">Included</span></td></tr>
+              <tr><th scope="row">Sound effects generator</th><td>5 presets</td><td>All 10 + Mutate + editor</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pricing">
+          <div class="plan-card reveal">
+            <h3>Free</h3>
+            <p class="price"><span class="amount">$0</span></p>
+            <p class="plan-desc">The whole instrument, with Smart Transitions and the studio&rsquo;s piano roll.</p>
+            <ul class="checks">
+              <li>Basic mode with every knob, step and Motion</li>
+              <li>Advanced mode: piano roll, arrangement and mixer</li>
+              <li>Smooth and Cut transitions, two styles</li>
+              <li>Full mix to WAV or MP3, five sound effect presets</li>
+            </ul>
+            <span class="btn btn-ghost btn-block is-disabled" aria-disabled="true">Coming soon</span>
+          </div>
+          <div class="plan-card is-pro reveal">
+            <div class="plan-top">
+              <h3>Blipwave Pro</h3>
+              <span class="tag tag-accent">One-time</span>
+            </div>
+            <p class="price"><span class="amount">$9.99</span> <span class="per">once</span></p>
+            <p class="plan-desc">An in-app purchase on the Mac App Store. No subscription, and every future update is included.</p>
+            <ul class="checks">
+              <li><strong>Everything in Free</strong>, plus:</li>
+              <li>All transition styles and the full transition editor</li>
+              <li>All styles and custom wave instruments</li>
+              <li>Tracker, sound editor, chord row and automation</li>
+              <li>Loops, stems, transition clips, MIDI and OGG</li>
+              <li>Up to 8 tracks, unlimited scenes, every SFX preset</li>
+            </ul>
+            <span class="btn btn-primary btn-block is-disabled" aria-disabled="true">Coming soon</span>
+          </div>
+        </div>
+        <p class="price-note reveal">Prices in US dollars. The final price is set in the App Store and may vary by country.</p>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section section-tint facts-section" aria-labelledby="privacy-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Privacy</p>
+          <h2 id="privacy-title">Your music stays on your Mac.</h2>
+        </header>
+        <ul class="facts">
+          <li class="fact reveal">
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 20h7M12 16.5V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <p class="fact-big">Fully local</p>
+            <p>Sound, Smart Transitions and exports all run on your Mac. Nothing is uploaded, and no network is needed except for the App Store purchase.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m4 4 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <p class="fact-big">No account</p>
+            <p>Nothing to sign up for or sign in to. Pro comes from your App Store purchase, and Restore purchase brings it back.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5V8L14 3.5Zm0 0V8h4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <p class="fact-big">Songs are files</p>
+            <p>Each song is a single <code>.blip</code> file you save where you choose, with autosave and crash recovery.</p>
+          </li>
+          <li class="fact reveal">
+            <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m6 6 12 12" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <p class="fact-big">No trackers here</p>
+            <p>This site has no analytics, cookies or third-party scripts.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <header class="section-head reveal">
+          <p class="kicker">FAQ</p>
+          <h2 id="faq-title">Questions, answered.</h2>
+        </header>
+        <div class="faq reveal">
+          <details>
+            <summary>When can I get Blipwave?</summary>
+            <div class="faq-body">
+              <p>Blipwave is in development and not available for download yet. The first release is being prepared for the Mac App Store, and this page will link to it once it is published.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Which platforms does it run on?</summary>
+            <div class="faq-body">
+              <p>macOS first. A Windows version is planned for later.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Do I need to know music theory?</summary>
+            <div class="faq-body">
+              <p>No. Start from a template (Title theme, Battle loop, Shop music, Victory jingle, Video intro or Lo-fi chip beat), or write a melody on the device and let Blipwave fill in harmony, bass and drums in the current style. Chord mode keeps you in the song&rsquo;s key, and Smart Transitions handle key and tempo changes between scenes.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do the exports work in a game engine?</summary>
+            <div class="faq-body">
+              <p>Seamless loops carry their loop points inside the file: the standard <code>smpl</code> and <code>cue</code> chunks in WAV, and <code>LOOPSTART</code>/<code>LOOPLENGTH</code> tags in OGG, plus a small JSON file with the same points in samples and seconds.</p>
+              <p>Transition clips export every scene as a loop and every transition as its own clip, with a JSON file that describes when it&rsquo;s safe to switch, so your game can move from one scene to the next with the bridge in between.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it emulate a specific console?</summary>
+            <div class="faq-body">
+              <p>No. Blipwave has a retro <em>style</em> with its own sound engine: band-limited pulse waves, triangle, noise, custom waves and a simple FM voice. The optional Retro limits switch warns when a song uses more than four tracks or more than one note at a time on a track. It never blocks anything.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I play it with a MIDI keyboard?</summary>
+            <div class="faq-body">
+              <p>Yes. Notes from a MIDI keyboard, or from the computer keyboard, play the selected track. Choose the MIDI input, the audio output and the buffer size in Settings.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Which languages does it support?</summary>
+            <div class="faq-body">
+              <p>English and Spanish. Blipwave follows the system language, and you can change it in Settings.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How is Pro billed?</summary>
+            <div class="faq-body">
+              <p>Blipwave Pro is a one-time in-app purchase on the Mac App Store, at $9.99. There is no subscription and no expiration, and future updates are included. Apple handles the payment, and the final price may vary by country.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section final-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card reveal">
+          <img src="assets/icons/icon-512.webp" alt="" width="96" height="96" loading="lazy">
+          <h2 id="cta-title">Your next loop is one knob away.</h2>
+          <p>Coming soon to the Mac App Store. Free to start.</p>
+          <div class="cta-row">
+            <span class="btn btn-ghost btn-lg is-disabled" aria-disabled="true">Windows — later</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="strip" aria-hidden="true"><i style="--c:var(--c-coral)"></i><i style="--c:var(--c-violet)"></i><i style="--c:var(--c-teal)"></i><i style="--c:var(--c-amber)"></i><i style="--c:var(--c-go)"></i></div>
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="Blipwave, back to top">
+        <img src="assets/icons/favicon-64.png" alt="" width="24" height="24">
+        <span>Blipwave</span>
+      </a>
+      <p class="muted">© 2026 Monkiato</p>
+      <ul class="footer-links">
+        <li><a href="#modes">Two modes</a></li>
+        <li><a href="#transitions">Smart Transitions</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- The icon's dot-matrix square wave, drawn as a faint pattern behind the hero. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="matrix-dots" width="24" height="24" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="16" height="16" rx="4" fill="currentColor" opacity="0.07"/></pattern>
+      <symbol id="matrix-wave" viewBox="0 0 528 168" preserveAspectRatio="xMidYMid slice">
+        <rect width="528" height="168" fill="url(#matrix-dots)"/>
+        <g fill="var(--c-coral)" opacity="0.5">
+          <rect x="4" y="124" width="16" height="16" rx="4"/><rect x="28" y="124" width="16" height="16" rx="4"/>
+          <rect x="28" y="100" width="16" height="16" rx="4"/><rect x="28" y="76" width="16" height="16" rx="4"/><rect x="28" y="52" width="16" height="16" rx="4"/><rect x="28" y="28" width="16" height="16" rx="4"/>
+          <rect x="52" y="28" width="16" height="16" rx="4"/><rect x="76" y="28" width="16" height="16" rx="4"/><rect x="100" y="28" width="16" height="16" rx="4"/>
+          <rect x="100" y="52" width="16" height="16" rx="4"/><rect x="100" y="76" width="16" height="16" rx="4"/><rect x="100" y="100" width="16" height="16" rx="4"/><rect x="100" y="124" width="16" height="16" rx="4"/>
+          <rect x="124" y="124" width="16" height="16" rx="4"/><rect x="148" y="124" width="16" height="16" rx="4"/>
+          <rect x="148" y="100" width="16" height="16" rx="4"/><rect x="148" y="76" width="16" height="16" rx="4"/><rect x="148" y="52" width="16" height="16" rx="4"/><rect x="148" y="28" width="16" height="16" rx="4"/>
+          <rect x="172" y="28" width="16" height="16" rx="4"/><rect x="196" y="28" width="16" height="16" rx="4"/><rect x="220" y="28" width="16" height="16" rx="4"/>
+          <rect x="220" y="52" width="16" height="16" rx="4"/><rect x="220" y="76" width="16" height="16" rx="4"/><rect x="220" y="100" width="16" height="16" rx="4"/><rect x="220" y="124" width="16" height="16" rx="4"/>
+          <rect x="244" y="124" width="16" height="16" rx="4"/><rect x="268" y="124" width="16" height="16" rx="4"/>
+          <rect x="268" y="100" width="16" height="16" rx="4"/><rect x="268" y="76" width="16" height="16" rx="4"/><rect x="268" y="52" width="16" height="16" rx="4"/><rect x="268" y="28" width="16" height="16" rx="4"/>
+          <rect x="292" y="28" width="16" height="16" rx="4"/><rect x="316" y="28" width="16" height="16" rx="4"/><rect x="340" y="28" width="16" height="16" rx="4"/>
+          <rect x="340" y="52" width="16" height="16" rx="4"/><rect x="340" y="76" width="16" height="16" rx="4"/><rect x="340" y="100" width="16" height="16" rx="4"/><rect x="340" y="124" width="16" height="16" rx="4"/>
+          <rect x="364" y="124" width="16" height="16" rx="4"/><rect x="388" y="124" width="16" height="16" rx="4"/>
+          <rect x="388" y="100" width="16" height="16" rx="4"/><rect x="388" y="76" width="16" height="16" rx="4"/><rect x="388" y="52" width="16" height="16" rx="4"/><rect x="388" y="28" width="16" height="16" rx="4"/>
+          <rect x="412" y="28" width="16" height="16" rx="4"/><rect x="436" y="28" width="16" height="16" rx="4"/><rect x="460" y="28" width="16" height="16" rx="4"/>
+          <rect x="460" y="52" width="16" height="16" rx="4"/><rect x="460" y="76" width="16" height="16" rx="4"/><rect x="460" y="100" width="16" height="16" rx="4"/>
+        </g>
+        <rect x="484" y="124" width="16" height="16" rx="4" fill="var(--c-go)" opacity="0.8"/>
+      </symbol>
+    </defs>
+  </svg>
+</body>
+</html>

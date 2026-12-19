@@ -1,0 +1,69 @@
+<p align="center">
+  <img src="assets/icons/icon-512.webp" width="96" alt="Blipwave icon">
+</p>
+
+<h1 align="center">Blipwave</h1>
+
+<p align="center"><strong>Make chiptune music that sounds composed.</strong><br>
+A retro music maker for Mac that plays like a little hardware synth and grows into a full studio. Smart Transitions write the musical bridge between every section of your song.</p>
+
+<p align="center">
+  <a href="https://factoriato.github.io/blipwave-site/"><strong>Website</strong></a>
+</p>
+
+---
+
+> ### 🚧 In development, coming soon to the Mac App Store
+> Blipwave isn't available for download yet. The first release is being prepared for the **Mac App Store**. A Windows version will follow later.
+> This page will link to the App Store as soon as Blipwave is published.
+
+---
+
+<p align="center">
+  <img src="assets/screens/basic.png" alt="Blipwave in Basic mode: a retro screen showing a pulse wave, six big knobs, track buttons, Chord, Arp and Motion, the scenes row with a Build-up Smart Transition queued, and 16 lit step pads" width="900">
+</p>
+
+## What Blipwave does
+
+- **Smart Transitions.** When one scene changes into another, Blipwave writes a short musical bridge: it switches on the beat, bar or phrase, links keys with pivot chords, ramps the tempo and hands tracks over one at a time. Five styles: Smooth, Build-up, Drop, Cut and Fade.
+- **Basic mode, the device.** Six big knobs (Tone, Punch, Wobble, Glide, Echo, Crunch), a retro screen, a 16-step sequencer, motion recording, and live playing from the computer keyboard or a MIDI keyboard.
+- **Advanced mode, the studio.** The same song with an arrangement timeline, piano roll, chord row, mixer, tracker, sound editor and automation lanes.
+- **Ready-to-use exports.** Full mix to WAV or MP3, seamless loops with loop points, stems per track, transition clips with JSON for game engines, MIDI, and a built-in sound effects generator.
+- **Fully local.** Everything runs on your Mac. No account, nothing uploaded.
+
+### Blipwave Pro
+
+| | Free | Pro |
+|---|:---:|:---:|
+| Basic mode: six knobs, 16 steps, Chord, Arp, Motion | ✓ | ✓ |
+| Tracks and scenes per song | 4 and 4 | 8 tracks, unlimited scenes |
+| Smart Transitions | Smooth, Cut | All five + full editor |
+| Styles | Pocket 8-bit, Arcade | All five + custom wave instruments |
+| Advanced mode: piano roll and arrangement | ✓ | ✓ |
+| Chord row | View only | Edit |
+| **Tracker, sound editor, automation lanes** | | ✓ |
+| Full mix to WAV or MP3 | ✓ | ✓ |
+| **Seamless loops, stems, transition clips, MIDI, OGG** | | ✓ |
+| Sound effects generator | 5 presets | All 10 + Mutate + editor |
+| **Price** | Free | **$9.99 one-time** |
+
+Pro is a single one-time purchase on the Mac App Store: no subscription and no expiration, and all future updates are included. The final price is set in the App Store and may vary by country.
+
+## Screenshots
+
+| Advanced mode | A Smart Transition |
+|---|---|
+| ![Advanced mode](assets/screens/advanced.png) | ![Transition inspector](assets/screens/transition-crop.png) |
+| **Export** | **Sound effects** |
+| ![Export dialog](assets/screens/export-crop.png) | ![Sound effects generator](assets/screens/sfx-crop.png) |
+
+## Status and platforms
+
+- **macOS:** in development, coming soon to the Mac App Store.
+- **Windows:** planned for later.
+
+## About this repository
+
+This repository hosts Blipwave's public website ([factoriato.github.io/blipwave-site](https://factoriato.github.io/blipwave-site/)), deployed with GitHub Pages. Only the page itself is published (`index.html`, `styles.css`, `main.js` and `assets/`, collected by `tools/build_site.sh`). The app itself is developed in a separate repository. The screenshots show the app's demo song in its browser preview mode; `tools/` holds the scripts that capture and prepare them, and `store/` the Mac App Store screenshots and listing draft.
+
+© 2026 Monkiato. All rights reserved.

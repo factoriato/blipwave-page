@@ -1,0 +1,6 @@
+# Raw captures from tools/shots.mjs (regenerated, large)
+tools/raw/
+.DS_Store
+# Local copy of what the Pages workflow publishes (tools/build_site.sh)
+_site/
+__pycache__/

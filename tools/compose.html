@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Layouts for the Open Graph image and the App Store screenshots, rendered by tools/compose.mjs.
+     #og                                  1200x630
+     #store&shot=basic&theme=dark&title=...&sub=...  1440x900 CSS px, captured at scale 2 (2880x1800) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+    --coral: #ff7a59; --violet: #a78bfa; --teal: #2dd4bf; --amber: #fbbf24; --go: #3ddc84;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { overflow: hidden; }
+  body { font-family: var(--font-display); color: #eceef2; -webkit-font-smoothing: antialiased; }
+  /* The captures include the app's own title bar and traffic lights. */
+  .window { position: relative; border-radius: 12px; overflow: hidden; background: #17181c;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 2px 6px rgba(0, 0, 0, 0.3), 0 24px 60px -12px rgba(0, 0, 0, 0.6), 0 50px 100px -30px rgba(255, 110, 70, 0.22); }
+  .window img { display: block; width: 100%; }
+  .strip { position: absolute; left: 0; right: 0; bottom: 0; display: flex; height: 8px; }
+  .strip i { flex: 1; background: var(--c); }
+  /* The icon's dot grid, faint. */
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255, 255, 255, 0.06) 5px, transparent 5.5px); background-size: 24px 24px; }
+
+  /* Open Graph */
+  .og { width: 1200px; height: 630px; position: relative; overflow: hidden; background: radial-gradient(120% 120% at 0% 0%, #23252c 0%, #131417 60%); }
+  .og .dots { -webkit-mask-image: linear-gradient(90deg, #000, transparent 60%); }
+  .og .copy { position: absolute; left: 72px; top: 132px; width: 500px; }
+  .og .brand { display: flex; align-items: center; gap: 18px; font-size: 44px; font-weight: 700; letter-spacing: -0.02em; }
+  .og .brand img { width: 92px; height: 92px; margin: -10px; }
+  .og h1 { margin-top: 44px; font-size: 56px; line-height: 1.04; font-weight: 760; letter-spacing: -0.035em; }
+  .og p { margin-top: 24px; font-size: 25px; line-height: 1.45; color: #b5b9c3; }
+  .og .window { position: absolute; left: 600px; top: 96px; width: 900px; }
+  .og .glow { position: absolute; right: -60px; top: -140px; width: 760px; height: 560px; border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(255, 122, 89, 0.26), transparent); filter: blur(20px); }
+
+  /* App Store */
+  .store { width: 1440px; height: 900px; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center;
+    background: radial-gradient(90% 80% at 50% 0%, #25272e 0%, #131417 70%); }
+  .store.light { background: radial-gradient(90% 80% at 50% 0%, #ffffff 0%, #f1ede6 70%); color: #1b1a17; }
+  .store.light p { color: #4b4842; }
+  .store.light .dots { background-image: radial-gradient(circle, rgba(0, 0, 0, 0.045) 5px, transparent 5.5px); }
+  .store .dots { -webkit-mask-image: linear-gradient(180deg, #000, transparent 40%); }
+  .store h1 { position: relative; margin-top: 52px; font-size: 46px; font-weight: 740; letter-spacing: -0.03em; text-align: center; }
+  .store p { position: relative; margin-top: 10px; font-size: 21px; color: #b5b9c3; text-align: center; }
+  .store .window { margin-top: 34px; width: 1080px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  const q = new URLSearchParams(location.hash.slice(1));
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const win = (src) => `<figure class="window"><img src="${src}" alt=""></figure>`;
+  const strip = `<div class="strip">${["coral", "violet", "teal", "amber", "go"].map((c) => `<i style="--c:var(--${c})"></i>`).join("")}</div>`;
+  const root = document.getElementById("root");
+  if (q.has("og")) {
+    root.innerHTML = `<div class="og"><div class="dots"></div><div class="glow"></div>
+      <div class="copy">
+        <div class="brand"><img src="source/app-icon.png" alt="">Blipwave</div>
+        <h1>Make chiptune music that sounds composed.</h1>
+        <p>A retro music maker for Mac, with Smart&nbsp;Transitions.</p>
+      </div>${win("raw/basic-dark.png")}${strip}</div>`;
+  } else {
+    const theme = q.get("theme") ?? "dark";
+    root.innerHTML = `<div class="store ${theme}"><div class="dots"></div><h1>${esc(q.get("title"))}</h1><p>${esc(q.get("sub") ?? "")}</p>${win(`raw/${q.get("shot")}-${theme}.png`)}</div>`;
+  }
+  Promise.all([...document.images].map((i) => i.decode().catch(() => {}))).then(() => { document.body.dataset.ready = "1"; });
+</script>
+</body>
+</html>
