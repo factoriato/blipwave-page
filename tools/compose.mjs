@@ -24,7 +24,7 @@ const STORE = [
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const port = 9900 + Math.floor(Math.random() * 90);
-const profile = mkdtempSync(join(tmpdir(), "blipwave-site-compose-"));
+const profile = mkdtempSync(join(tmpdir(), "blipwave-page-compose-"));
 const chrome = spawn(CHROME, ["--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files", `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`, "about:blank"], { stdio: "ignore" });
 let ws;
 let seq = 0;

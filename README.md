@@ -8,7 +8,7 @@
 A retro music maker for Mac that plays like a little hardware synth and grows into a full studio. Smart Transitions write the musical bridge between every section of your song.</p>
 
 <p align="center">
-  <a href="https://factoriato.github.io/blipwave-site/"><strong>Website</strong></a>
+  <a href="https://factoriato.github.io/blipwave-page/"><strong>Website</strong></a>
 </p>
 
 ---
@@ -64,6 +64,6 @@ Pro is a single one-time purchase on the Mac App Store: no subscription and no e
 
 ## About this repository
 
-This repository hosts Blipwave's public website ([factoriato.github.io/blipwave-site](https://factoriato.github.io/blipwave-site/)), deployed with GitHub Pages. Only the page itself is published (`index.html`, `styles.css`, `main.js` and `assets/`, collected by `tools/build_site.sh`). The app itself is developed in a separate repository. The screenshots show the app's demo song in its browser preview mode; `tools/` holds the scripts that capture and prepare them, and `store/` the Mac App Store screenshots and listing draft.
+This repository hosts Blipwave's public website ([factoriato.github.io/blipwave-page](https://factoriato.github.io/blipwave-page/)), deployed with GitHub Pages. Only the page itself is published (`index.html`, `styles.css`, `main.js` and `assets/`, collected by `tools/build_site.sh`). The app itself is developed in a separate repository. The screenshots show the app's demo song in its browser preview mode; `tools/` holds the scripts that capture and prepare them, and `store/` the Mac App Store screenshots and listing draft.
 
 © 2026 Monkiato. All rights reserved.

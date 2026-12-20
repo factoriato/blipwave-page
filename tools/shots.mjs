@@ -56,7 +56,7 @@ const SHOTS = [
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const port = 9500 + Math.floor(Math.random() * 400);
-const profile = mkdtempSync(join(tmpdir(), "blipwave-site-shots-"));
+const profile = mkdtempSync(join(tmpdir(), "blipwave-page-shots-"));
 const chrome = spawn(CHROME, ["--headless=new", "--disable-gpu", "--hide-scrollbars", `--window-size=${W},${H}`, `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`, "about:blank"], { stdio: "ignore" });
 
 let ws;
