@@ -37,7 +37,7 @@ A retro music maker for Mac that plays like a little hardware synth and grows in
 | Basic mode: six knobs, 16 steps, Chord, Arp, Motion | ✓ | ✓ |
 | Tracks and scenes per song | 4 and 4 | 8 tracks, unlimited scenes |
 | Smart Transitions | Smooth, Cut | All five + full editor |
-| Styles | Pocket 8-bit, Arcade | All five + custom wave instruments |
+| Styles | Pocket 8-bit, Arcade, Synthwave | All six + custom wave instruments |
 | Advanced mode: piano roll and arrangement | ✓ | ✓ |
 | Chord row | View only | Edit |
 | **Tracker, sound editor, automation lanes** | | ✓ |

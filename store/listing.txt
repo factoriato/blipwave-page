@@ -34,7 +34,7 @@ PRIVATE BY DESIGN
 Everything runs on your Mac. No account, nothing uploaded.
 
 BLIPWAVE PRO
-A one-time purchase that unlocks every Pro feature, now and in future updates: all transition styles and the full transition editor, all five styles and custom wave instruments, up to 8 tracks and unlimited scenes, the tracker, sound editor, chord row editing and automation, every export, and the full sound effects generator. No subscription.
+A one-time purchase that unlocks every Pro feature, now and in future updates: all transition styles and the full transition editor, all six styles and custom wave instruments, up to 8 tracks and unlimited scenes, the tracker, sound editor, chord row editing and automation, every export, and the full sound effects generator. No subscription.
 
 ## Keywords: 89 of 100 bytes
 chiptune,8-bit,music,synth,sequencer,tracker,loop,game,retro,beat,sfx,composer,midi,pixel
