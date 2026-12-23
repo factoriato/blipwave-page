@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Blipwave — Make chiptune music that sounds composed</title>
   <meta name="description" content="Blipwave is a chiptune-style music maker for Mac. It plays like a small hardware synth, grows into a full studio, and writes a musical bridge between every section with Smart Transitions. Exports seamless loops, stems and transition clips for games and videos.">
-  <link rel="canonical" href="https://factoriato.github.io/blipwave-page/">
+  <link rel="canonical" href="https://factoriato.com/blipwave/">
+  <script>if (location.hostname === "factoriato.github.io") location.replace("https://factoriato.com/blipwave/" + location.search + location.hash);</script>
 
   <meta name="theme-color" content="#f6f4f0" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131417" media="(prefers-color-scheme: dark)">
@@ -15,15 +16,15 @@
   <meta property="og:site_name" content="Blipwave">
   <meta property="og:title" content="Blipwave — Make chiptune music that sounds composed">
   <meta property="og:description" content="A retro music maker for Mac that plays like a little hardware synth and grows into a full studio. Smart Transitions write the bridge between every section.">
-  <meta property="og:url" content="https://factoriato.github.io/blipwave-page/">
-  <meta property="og:image" content="https://factoriato.github.io/blipwave-page/assets/og-image.png">
+  <meta property="og:url" content="https://factoriato.com/blipwave/">
+  <meta property="og:image" content="https://factoriato.com/blipwave/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Blipwave app icon, a dot-matrix square wave, next to the device view with its retro screen, six knobs and 16 lit steps">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Blipwave — Make chiptune music that sounds composed">
   <meta name="twitter:description" content="A chiptune-style music maker for Mac, with Smart Transitions between every section.">
-  <meta name="twitter:image" content="https://factoriato.github.io/blipwave-page/assets/og-image.png">
+  <meta name="twitter:image" content="https://factoriato.com/blipwave/assets/og-image.png">
 
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
@@ -34,6 +35,8 @@
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
   <script src="main.js" defer></script>
+  <script src="/buy/config.js" defer></script>
+  <script src="/buy/buy.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -55,6 +58,7 @@
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
+        <a class="btn btn-primary btn-sm" href="/blipwave/download/">Download</a>
       </nav>
     </div>
   </header>
@@ -68,15 +72,15 @@
         <h1 class="reveal" id="hero-title">Make chiptune music that sounds&nbsp;composed.</h1>
         <p class="lede reveal">Blipwave plays like a little hardware synth and grows into a full studio. Turn knobs, tap steps, and let Smart Transitions write the bridge between every section of your song.</p>
         <div class="cta-row reveal">
-          <p class="status">
+          <a class="btn btn-primary btn-lg" href="/blipwave/download/">
             <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52ZM14.2 6.13c.6-.74 1.01-1.75.9-2.77-.87.04-1.93.58-2.55 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.57-1.22Z" fill="currentColor"/></svg>
-            Coming soon to the Mac App Store
-          </p>
+            Download for Mac
+          </a>
           <a class="btn btn-ghost btn-lg" href="#modes">See how it works
             <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
-        <p class="fineprint reveal">In development · Free to start · Pro $9.99 one-time · <span class="muted">Windows later</span></p>
+        <p class="fineprint reveal">Free · Pro $9.99 one-time · macOS 13 or later, Apple Silicon and Intel · <span class="muted">Windows later</span></p>
       </div>
 
       <div class="container hero-shot reveal">
@@ -379,7 +383,7 @@
 
     <!-- Pricing -->
     <section class="section" id="pricing" aria-labelledby="pricing-title">
-      <div class="container">
+      <div class="container" data-buy="blipwave">
         <header class="section-head reveal">
           <p class="kicker">Free and Pro</p>
           <h2 id="pricing-title">Free to make music. One price for everything else.</h2>
@@ -418,7 +422,7 @@
               <li>Smooth and Cut transitions, two styles</li>
               <li>Full mix to WAV or MP3, five sound effect presets</li>
             </ul>
-            <span class="btn btn-ghost btn-block is-disabled" aria-disabled="true">Coming soon</span>
+            <a class="btn btn-ghost btn-block" href="/blipwave/download/">Download for Mac</a>
           </div>
           <div class="plan-card is-pro reveal">
             <div class="plan-top">
@@ -426,7 +430,7 @@
               <span class="tag tag-accent">One-time</span>
             </div>
             <p class="price"><span class="amount">$9.99</span> <span class="per">once</span></p>
-            <p class="plan-desc">An in-app purchase on the Mac App Store. No subscription, and every future update is included.</p>
+            <p class="plan-desc">Pay once, yours forever. No subscription, and every future update is included.</p>
             <ul class="checks">
               <li><strong>Everything in Free</strong>, plus:</li>
               <li>All transition styles and the full transition editor</li>
@@ -435,10 +439,30 @@
               <li>Loops, stems, transition clips, MIDI and OGG</li>
               <li>Up to 8 tracks, unlimited scenes, every SFX preset</li>
             </ul>
-            <span class="btn btn-primary btn-block is-disabled" aria-disabled="true">Coming soon</span>
+            <button class="btn btn-primary btn-block" type="button" data-checkout disabled>Buy Blipwave Pro</button>
+            <p class="buy-status" data-status role="status"></p>
           </div>
         </div>
-        <p class="price-note reveal">Prices in US dollars. The final price is set in the App Store and may vary by country.</p>
+        <p class="price-note reveal">Price in US dollars; the checkout shows it in your currency and adds tax where it applies. 14-day refund, no questions asked. Sold by Factoriato through Paddle, our reseller and Merchant of Record: see the <a href="https://factoriato.com/terms/">Terms</a>, <a href="https://factoriato.com/privacy/">Privacy Policy</a> and <a href="https://factoriato.com/refunds/">Refund Policy</a>.</p>
+
+        <div class="buy-done" data-step="done" hidden>
+          <h3>Thank you!</h3>
+          <p data-done-text>Your license is being prepared…</p>
+          <div class="license-box" data-license-box hidden>
+            <label for="license-text">Your Blipwave Pro license</label>
+            <textarea id="license-text" readonly rows="4" data-license></textarea>
+            <p class="license-actions">
+              <button class="btn btn-primary" type="button" data-copy>Copy license</button>
+              <button class="btn btn-ghost" type="button" data-download>Download as a file</button>
+            </p>
+            <ol class="buy-steps">
+              <li>In Blipwave, choose <strong>Enter license…</strong> on the Pro screen or in <strong>Settings</strong>.</li>
+              <li>Paste the license, or open the downloaded file.</li>
+              <li>Pro unlocks at once and works offline from then on.</li>
+            </ol>
+            <p class="buy-small">Keep this license: it&rsquo;s yours for good. Lost it? Get it again on <a href="https://factoriato.com/license/">Find my license</a> with your email and this order ID: <code data-txn></code></p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -453,12 +477,12 @@
           <li class="fact reveal">
             <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 20h7M12 16.5V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
             <p class="fact-big">Fully local</p>
-            <p>Sound, Smart Transitions and exports all run on your Mac. Nothing is uploaded, and no network is needed except for the App Store purchase.</p>
+            <p>Sound, Smart Transitions and exports all run on your Mac. Nothing is uploaded, and no network is needed except to buy Pro and check for updates.</p>
           </li>
           <li class="fact reveal">
             <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m4 4 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
             <p class="fact-big">No account</p>
-            <p>Nothing to sign up for or sign in to. Pro comes from your App Store purchase, and Restore purchase brings it back.</p>
+            <p>Nothing to sign up for or sign in to. Pro is a license you paste into the app once, and it works offline.</p>
           </li>
           <li class="fact reveal">
             <span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5V8L14 3.5Zm0 0V8h4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
@@ -485,7 +509,19 @@
           <details>
             <summary>When can I get Blipwave?</summary>
             <div class="faq-body">
-              <p>Blipwave is in development and not available for download yet. The first release is being prepared for the Mac App Store, and this page will link to it once it is published.</p>
+              <p>Now. <a href="/blipwave/download/">Download Blipwave</a> for free, for macOS 13 or later on Apple Silicon and Intel. Blipwave checks for updates by itself and installs them when you click <strong>Install and restart</strong>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>macOS says it can&rsquo;t verify Blipwave. What do I do?</summary>
+            <div class="faq-body">
+              <p>Blipwave isn&rsquo;t notarized by Apple yet, so macOS asks you to confirm the first launch once:</p>
+              <ol class="buy-steps">
+                <li>Open Blipwave. When macOS says it can&rsquo;t verify it, click <strong>Done</strong>.</li>
+                <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down to <strong>Security</strong>, and click <strong>Open Anyway</strong> next to &ldquo;Blipwave was blocked&rdquo;.</li>
+                <li>Confirm with your password or Touch ID, then click <strong>Open Anyway</strong>.</li>
+              </ol>
+              <p>On macOS 13 and 14 you can also Control-click Blipwave in Applications and choose <strong>Open</strong>. You only do this once; Blipwave&rsquo;s own updates don&rsquo;t ask again.</p>
             </div>
           </details>
           <details>
@@ -528,7 +564,8 @@
           <details>
             <summary>How is Pro billed?</summary>
             <div class="faq-body">
-              <p>Blipwave Pro is a one-time in-app purchase on the Mac App Store, at $9.99. There is no subscription and no expiration, and future updates are included. Apple handles the payment, and the final price may vary by country.</p>
+              <p>Blipwave Pro is a one-time purchase of $9.99. There is no subscription and no expiration, and future updates are included. Paddle handles the payment and shows the price in your currency.</p>
+              <p>Buy Pro <a href="#pricing">on this page</a> and enter the license in Blipwave (<strong>Enter license…</strong> on the Pro screen or in Settings). Making music, Smart Transitions and full-mix exports are free.</p>
             </div>
           </details>
         </div>
@@ -541,8 +578,9 @@
         <div class="cta-card reveal">
           <img src="assets/icons/icon-512.webp" alt="" width="96" height="96" loading="lazy">
           <h2 id="cta-title">Your next loop is one knob away.</h2>
-          <p>Coming soon to the Mac App Store. Free to start.</p>
+          <p>Free to download for macOS 13 or later, Apple Silicon and Intel.</p>
           <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="/blipwave/download/">Download for Mac</a>
             <span class="btn btn-ghost btn-lg is-disabled" aria-disabled="true">Windows — later</span>
           </div>
         </div>
@@ -557,12 +595,16 @@
         <img src="assets/icons/favicon-64.png" alt="" width="24" height="24">
         <span>Blipwave</span>
       </a>
-      <p class="muted">© 2026 Monkiato</p>
+      <p class="muted">© 2026 Factoriato</p>
       <ul class="footer-links">
         <li><a href="#modes">Two modes</a></li>
         <li><a href="#transitions">Smart Transitions</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li><a href="https://factoriato.com/terms/">Terms</a></li>
+        <li><a href="https://factoriato.com/privacy/">Privacy</a></li>
+        <li><a href="https://factoriato.com/refunds/">Refunds</a></li>
+        <li><a href="https://factoriato.com/license/">Find my license</a></li>
       </ul>
     </div>
   </footer>

@@ -8,4 +8,5 @@ rm -rf _site
 mkdir _site
 cp index.html styles.css main.js _site/
 cp -R assets _site/assets
+cp -R download _site/download
 echo "_site: $(find _site -type f | wc -l | tr -d ' ') files"

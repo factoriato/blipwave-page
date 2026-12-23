@@ -8,14 +8,13 @@
 A retro music maker for Mac that plays like a little hardware synth and grows into a full studio. Smart Transitions write the musical bridge between every section of your song.</p>
 
 <p align="center">
-  <a href="https://factoriato.github.io/blipwave-page/"><strong>Website</strong></a>
+  <a href="https://factoriato.com/blipwave/"><strong>Website</strong></a>
 </p>
 
 ---
 
-> ### 🚧 In development, coming soon to the Mac App Store
-> Blipwave isn't available for download yet. The first release is being prepared for the **Mac App Store**. A Windows version will follow later.
-> This page will link to the App Store as soon as Blipwave is published.
+> ### ⬇️ [Download Blipwave for Mac](https://github.com/factoriato/blipwave-page/releases/latest/download/Blipwave.dmg)
+> Free, for macOS 13 or later, Apple Silicon and Intel. Blipwave isn't notarized by Apple yet: the first time you open it, allow it in **System Settings › Privacy & Security › Open Anyway**. All versions are on the [Releases](https://github.com/factoriato/blipwave-page/releases) page. A Windows version will follow later.
 
 ---
 
@@ -47,7 +46,7 @@ A retro music maker for Mac that plays like a little hardware synth and grows in
 | Sound effects generator | 5 presets | All 10 + Mutate + editor |
 | **Price** | Free | **$9.99 one-time** |
 
-Pro is a single one-time purchase on the Mac App Store: no subscription and no expiration, and all future updates are included. The final price is set in the App Store and may vary by country.
+Pro is a single one-time purchase of $9.99 on [the website](https://factoriato.com/blipwave/#pricing): no subscription and no expiration, and all future updates are included. You get a license to paste into the app.
 
 ## Screenshots
 
@@ -59,11 +58,11 @@ Pro is a single one-time purchase on the Mac App Store: no subscription and no e
 
 ## Status and platforms
 
-- **macOS:** in development, coming soon to the Mac App Store.
+- **macOS:** 13 or later, Apple Silicon and Intel.
 - **Windows:** planned for later.
 
 ## About this repository
 
-This repository hosts Blipwave's public website ([factoriato.github.io/blipwave-page](https://factoriato.github.io/blipwave-page/)), deployed with GitHub Pages. Only the page itself is published (`index.html`, `styles.css`, `main.js` and `assets/`, collected by `tools/build_site.sh`). The app itself is developed in a separate repository. The screenshots show the app's demo song in its browser preview mode; `tools/` holds the scripts that capture and prepare them, and `store/` the Mac App Store screenshots and listing draft.
+This repository hosts Blipwave's public website, served at [factoriato.com/blipwave](https://factoriato.com/blipwave/) (the factoriato.com server's deploy script copies the files collected by `tools/build_site.sh` into its site) and also published by GitHub Pages, whose copy redirects to factoriato.com. Only the page itself is published (`index.html`, `styles.css`, `main.js`, `assets/` and `download/`). The Buy Blipwave Pro button uses the shared checkout scripts at `factoriato.com/buy/` (config and Paddle settings live in the factoriato repository). The app's releases (the DMG and the auto-update files) are published as [releases of this repository](https://github.com/factoriato/blipwave-page/releases) so they can be downloaded publicly. The app itself is developed in a separate repository. The screenshots show the app's demo song in its browser preview mode; `tools/` holds the scripts that capture and prepare them, and `store/` the Mac App Store screenshots and listing draft.
 
-© 2026 Monkiato. All rights reserved.
+© 2026 Factoriato. All rights reserved.
