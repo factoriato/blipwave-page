@@ -50,7 +50,7 @@ const SHOTS = [
   { name: "advanced", query: "mode=advanced&sel=transition:1", ready: ".titlebar", crops: { "transition-crop": "({ x: 500, y: 50, w: 940, h: 450 })" } },
   { name: "export", query: "dialog=export", ready: ".dlg", crops: { "export-crop": "__rect('.dlg', 28)" } },
   { name: "sfx", query: "dialog=sfx-kept", ready: ".dlg", crops: { "sfx-crop": "__rect('.dlg', 28)" } },
-  { name: "mixer", query: "mode=advanced&tab=mixer", ready: ".titlebar", crops: { "mixer-crop": "({ x: 240, y: 166, w: 760, h: 728 })" } },
+  { name: "mixer", query: "mode=advanced&tab=mixer", ready: ".titlebar", crops: { "mixer-crop": "({ x: 240, y: 166, w: 900, h: 728 })" } },
   { name: "tracker", query: "mode=advanced&sel=transition:1&tab=tracker", ready: ".titlebar", crops: { "tracker-crop": "({ x: 240, y: 166, w: 760, h: 728 })" } },
 ];
 
